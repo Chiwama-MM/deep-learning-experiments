@@ -1,0 +1,7 @@
+tensorflow==2.10.1
+tensorflow-datasets
+numpy<1.24
+pandas
+scikit-learn
+matplotlib
+jupyterlab
